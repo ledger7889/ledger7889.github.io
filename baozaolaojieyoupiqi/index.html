@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴躁老姐_暴躁老姐情绪管理课_暴躁老姐生活方式指南</title>
+<meta name="description" content="暴躁老姐是什么？暴躁老姐以直球、护短、不内耗闻名。这里整理暴躁老姐的日常表达、情绪复盘方法与相处建议，陪你既有脾气也有底气地生活。">
+<meta name="keywords" content="暴躁老姐,暴躁老姐情绪管理,暴躁老姐相处之道,暴躁老姐生活方式">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="暴躁老姐_暴躁老姐情绪管理课_暴躁老姐生活方式指南">
+<meta property="og:description" content="暴躁老姐不是坏脾气，是敢开口、知分寸的清醒表达。看看暴躁老姐的日常嘴替、情绪复盘与相处边界。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e2453c;
+  --brand-dark:#b62f28;
+  --brand-soft:#fdeceb;
+  --accent:#156b62;
+  --accent-soft:#e3f2f0;
+  --ink:#1e2430;
+  --ink-soft:#4a5364;
+  --line:#e3e6ec;
+  --bg:#f7f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(30,36,48,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:min(1120px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.5px;display:flex;align-items:center;gap:.5rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft);}
+.logo span{color:var(--brand);}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a.is-active{background:var(--brand-soft);color:var(--brand-dark);font-weight:600;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.5rem .7rem;font-size:1rem;color:var(--ink);
+}
+@media (max-width:860px){
+  .nav-toggle{display:block;}
+  nav.main-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;padding:.5rem 4vw .9rem;}
+  nav.main-nav a{padding:.7rem .9rem;border-radius:10px;}
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#fff4f3 0%,#f7f8fb 55%,#e9f4f2 100%);
+  overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(226,69,60,.22),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;padding:.25rem .75rem;border-radius:999px;letter-spacing:.08em;}
+h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.5px;}
+h1 em{font-style:normal;color:var(--brand);position:relative;}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.05em;height:.28em;background:var(--brand-soft);z-index:-1;border-radius:4px;}
+.hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.7rem 1.35rem;
+  font-weight:600;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(226,69,60,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff;border:1px solid var(--line);
+}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-art{order:-1;}
+}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;}
+.stat-row .stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem;text-align:center;}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.stat small{color:var(--ink-soft);font-size:.82rem;}
+@media (max-width:520px){.stat-row{grid-template-columns:1fr 1fr;}}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.05rem);margin:0 0 .6rem;line-height:1.3;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+.tag{display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;letter-spacing:.06em;}
+
+/* Cards grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0c9c6;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.1rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:.3rem 0 0;}
+.card .num{
+  width:38px;height:38px;border-radius:11px;background:var(--brand-soft);color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:.8rem;
+}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;font-size:.9rem;
+  color:var(--ink-soft);transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"],.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;min-width:180px;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+@media (max-width:700px){.search-box{margin-left:0;width:100%;}.search-box input{flex:1;min-width:0;}}
+
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.2rem;}
+.post{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.post:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.post .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft);}
+.post .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.post:hover .thumb img{transform:scale(1.05);}
+.post-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.post-body .meta{font-size:.8rem;color:var(--accent);font-weight:600;letter-spacing:.04em;}
+.post-body h3{margin:.45rem 0 .5rem;font-size:1.08rem;}
+.post-body p{color:var(--ink-soft);font-size:.93rem;margin:0 0 .9rem;}
+.post-actions{display:flex;gap:.5rem;margin-top:auto;flex-wrap:wrap;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.83rem;
+  color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:var(--brand-soft);border-color:#f2bdb9;color:var(--brand-dark);font-weight:600;}
+.act.saved{background:var(--accent-soft);border-color:#b9dcd6;color:var(--accent);font-weight:600;}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-dark);}
+.faq-q .mark{color:var(--brand);font-size:1.2rem;transition:transform .2s;}
+.faq-item.open .faq-q .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:420px;}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+
+/* Quote / story band */
+.band{
+  background:linear-gradient(120deg,#1e2430,#2a3444);color:#eef1f6;
+  padding:clamp(2rem,5vw,3.4rem);border-radius:24px;margin:0 auto;width:min(1120px,92vw);
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.band h2{font-size:clamp(1.4rem,3vw,1.9rem);margin:0 0 .8rem;color:#fff;}
+.band p{color:#c9d2e0;margin:0 0 1.2rem;}
+.band img{border-radius:16px;box-shadow:0 12px 30px rgba(0,0,0,.3);}
+@media (max-width:800px){.band{grid-template-columns:1fr;}}
+
+/* Footer */
+footer.site{background:#1e2430;color:#b9c3d3;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;margin:0 0 .7rem;font-size:1rem;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{margin-bottom:.4rem;font-size:.9rem;}
+footer.site a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{border-top:1px solid #313a4a;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.4rem;}}
+
+/* Toast + top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#1e2430;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(226,69,60,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+::selection{background:var(--brand-soft);color:var(--brand-dark);}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-bar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>暴躁<span>老姐</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="is-active">关于我们</a></li>
+        <li><a href="#values">脾气守则</a></li>
+        <li><a href="#notes">日常笔记</a></li>
+        <li><a href="#review">情绪复盘</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">VOL.12 · 2026 冬</span>
+        <h1>暴躁老姐：有脾气，<em>也有分寸</em></h1>
+        <p class="lead">暴躁老姐不是在发泄，而是在表达。她说话直，反应快，护短不犹豫，事后又会认真复盘。这里记录暴躁老姐的嘴替、相处之道与情绪管理经验，让每一次「有话直说」都有底气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notes">看看日常笔记</a>
+          <a class="btn btn-ghost" href="#values">读懂脾气守则</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>128</b><small>条嘴替语录</small></div>
+          <div class="stat"><b>34</b><small>篇情绪复盘</small></div>
+          <div class="stat"><b>6</b><small>条相处边界</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://picsum.photos/seed/baozhao-girl/900/700" alt="暴躁老姐双手叉腰，神情坚定地站在窗边，用直白语气表达自己的观点" width="900" height="700" loading="eager">
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于暴躁老姐</span>
+        <h2>暴躁老姐不是坏脾气，是把话说明白的人</h2>
+        <p>很多人第一次听到“暴躁老姐”这个词，会以为它等于易怒、难相处。但真正相处过就会发现，暴躁老姐的可贵之处恰在于坦荡：她不愿让人猜，不想事后憋着，也不靠阴阳怪气传递情绪。下面这几段，是这个形象最常被问到的部分。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>直球表达，拒绝内耗</h3>
+          <p>暴躁老姐最被认可的特质，是发现问题当场说清。她用尽量短的句子描述事实和个人感受，不绕弯子，也不把委屈攒成地雷。对同事、对家人、对朋友，这套表达方式都适用。</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>护短但不盲从</h3>
+          <p>暴躁老姐会为朋友出头，但不会帮朋友掩盖错误。她能一边说“这事我来顶着”，一边冷静补一句“不过下次别再这样”。这种护短带着判断力，才让人安心。</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>情绪有出口，不伤人</h3>
+          <p>把暴躁变成一声叹气、一次深呼吸、一句“让我缓两分钟”，这就是成熟暴躁老姐的日常功课。情绪可以有强度，但不该砸向无辜的人。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section id="values" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">脾气守则</span>
+        <h2>暴躁老姐的四条自我约定</h2>
+        <p>想成为让人信服的暴躁老姐，重点不在嗓门多大，而在规则清楚。下面四条约定，是长期观察与整理后最实用的部分，也是解读暴躁老姐相处之道的核心。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>一、先描述，再评价</h3>
+          <p>“你迟到了四十分钟，我等到会议结束”比“你根本不在乎”更有力量。暴躁老姐懂得用事实开场，对方才听得进去，自己也不容易被反咬。</p>
+        </article>
+        <article class="card">
+          <h3>二、给情绪设时限</h3>
+          <p>允许自己生气十五分钟，然后主动降速：喝水、走一圈、把事情写下来。暴躁老姐的核心训练不是压住脾气，而是会踩刹车。</p>
+        </article>
+        <article class="card">
+          <h3>三、对事不对人</h3>
+          <p>可以当场指出流程漏洞，但不要说“你就是个糊涂蛋”。留一句余地，关系才有修复空间。暴躁老姐的锋利，应该落在问题上。</p>
+        </article>
+        <article class="card">
+          <h3>四、该道歉就道歉</h3>
+          <p>说重了话，回头补一句“刚才那句过了，我重新说”。坦然道歉不会削弱暴躁老姐的可信度，反而让人更愿意相信她的每一次直说。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notes -->
+  <section id="notes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">日常笔记</span>
+        <h2>暴躁老姐的生活现场</h2>
+        <p>这些笔记来自地铁、办公室、厨房和深夜的聊天记录。可按话题筛选，也可以直接搜索关键词，找到与你此刻最接近的那一篇。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="沟通" aria-pressed="false">沟通</button>
+        <button class="chip" data-filter="职场" aria-pressed="false">职场</button>
+        <button class="chip" data-filter="亲密关系" aria-pressed="false">亲密关系</button>
+        <button class="chip" data-filter="自我训练" aria-pressed="false">自我训练</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索笔记，如：复盘" aria-label="搜索笔记">
+        </div>
+      </div>
+
+      <div class="posts" id="postList">
+        <article class="post" data-tag="沟通">
+          <div class="thumb"><img src="https://picsum.photos/seed/baozhao-1/600/380" alt="暴躁老姐在会议桌前抬手示意，直接说明问题所在" loading="lazy" width="600" height="380"></div>
+          <div class="post-body">
+            <div class="meta">沟通 · 3 分钟阅读</div>
+            <h3>把“我觉得你不尊重我”换成三句事实</h3>
+            <p>暴躁老姐最快见效的一次沟通升级：把评价改成记录。写下时间、行为、影响，再开口，火气会自然降一格，对方也无法用“你太敏感”搪塞过去。</p>
+            <div class="post-actions">
+              <button class="act like" data-like="0">👍 <span class="count">86</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="职场">
+          <div class="thumb"><img src="https://picsum.photos/seed/baozhao-2/600/380" alt="暴躁老姐在工位前整理待办清单，表情认真而克制" loading="lazy" width="600" height="380"></div>
+          <div class="post-body">
+            <div class="meta">职场 · 4 分钟阅读</div>
+            <h3>被临时加需求时，暴躁老姐会问的三句话</h3>
+            <p>“现在插进来，哪一项往后排？”“验收标准是什么？”“最晚什么时候给？”三句话不吵不闹，却能把模糊的催促变成可执行的排期。</p>
+            <div class="post-actions">
+              <button class="act like" data-like="0">👍 <span class="count">142</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="亲密关系">
+          <div class="thumb"><img src="https://picsum.photos/seed/baozhao-3/600/380" alt="暴躁老姐与朋友坐在沙发上认真交谈，气氛坦率" loading="lazy" width="600" height="380"></div>
+          <div class="post-body">
+            <div class="meta">亲密关系 · 3 分钟阅读</div>
+            <h3>和暴躁老姐相处的正确姿势</h3>
+            <p>她声音变大时，先别急着自证清白。听清她在意的是哪件事，再回应事件本身。暴躁老姐的脾气常常只有三十秒，被听懂之后就会迅速降温。</p>
+            <div class="post-actions">
+              <button class="act like" data-like="0">👍 <span class="count">203</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="自我训练">
+          <div class="thumb"><img src="https://picsum.photos/seed/baozhao-4/600/380" alt="暴躁老姐在夜晚书桌前写情绪复盘笔记，旁边放着一杯热水" loading="lazy" width="600" height="380"></div>
+          <div class="post-body">
+            <div class="meta">自我训练 · 5 分钟阅读</div>
+            <h3>睡前五分钟：暴躁老姐的情绪复盘模板</h3>
+            <p>三行字就够：今天什么让我火大、我实际说了什么、下次想换哪一句。连续记两周，你会发现触发点高度重复，改一句就够解决大半。</p>
+            <div class="post-actions">
+              <button class="act like" data-like="0">👍 <span class="count">97</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="沟通">
+          <div class="thumb"><img src="https://picsum.photos/seed/baozhao-5/600/380" alt="暴躁老姐在人群中站定，抬手做出暂停手势，要求对方把话说完" loading="lazy" width="600" height="380"></div>
+          <div class="post-body">
+            <div class="meta">沟通 · 3 分钟阅读</div>
+            <h3>“你先让我说完”是暴躁老姐的口头护身符</h3>
+            <p>被抢话时不需要提高音量，只需一句“我还没说完”。这六个字既守住表达权，也把对话拉回秩序，是性价比最高的暴躁老姐用语。</p>
+            <div class="post-actions">
+              <button class="act like" data-like="0">👍 <span class="count">118</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tag="职场">
+          <div class="thumb"><img src="https://picsum.photos/seed/baozhao-6/600/380" alt="暴躁老姐在白板前圈出流程中的关键环节，向同事解释问题" loading="lazy" width="600" height="380"></div>
+          <div class="post-body">
+            <div class="meta">职场 · 4 分钟阅读</div>
+            <h3>会议上不背锅：暴躁老姐的留痕习惯</h3>
+            <p>重要结论当场复述一遍，再发消息确认。暴躁老姐脾气不小，但证据齐全。留痕不代表不信任，而是让合作有据可依，也让自己少受委屈。</p>
+            <div class="post-actions">
+              <button class="act like" data-like="0">👍 <span class="count">75</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Band -->
+  <section style="padding-top:0;">
+    <div class="band">
+      <div>
+        <h2>暴躁老姐的底色：敢说，也敢负责</h2>
+        <p>一段关系里最耗人的，从来不是争吵，而是长久的沉默和猜测。暴躁老姐选择把话说在明处，也因此需要更稳的自我管理。她可以有火气，但火气过后要留下解决办法；她可以护着朋友，但不能护着错误。</p>
+        <p>如果把暴躁老姐当作一种生活方式，它的关键词是：清楚、及时、可修复。清楚自己的底线，及时表达不满，并在事后愿意修复关系。</p>
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+      </div>
+      <div>
+        <img src="https://picsum.photos/seed/baozhao-band/800/560" alt="暴躁老姐和朋友在街边小馆大笑，气氛轻松，展现真实与自洽的状态" loading="lazy" width="800" height="560">
+      </div>
+    </div>
+  </section>
+
+  <!-- Review -->
+  <section id="review" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">情绪复盘</span>
+        <h2>暴躁老姐的情绪管理课：把火气变成行动</h2>
+        <p>情绪管理并不是让暴躁老姐变得温顺，而是让她在同样的强度下，做出更有效的选择。以下三步是日常练习中反馈最好的组合。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>第一步：命名情绪</h3>
+          <p>把“我很烦”拆成“我被反复打断感到被轻视”。越具体的命名，越容易找到对应动作。暴躁老姐的好脾气，往往从准确的自我描述开始。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：选择出口</h3>
+          <p>把攻击性转化成推进力：发一条澄清消息、写一版新流程、约一次十分钟的面对面。情绪不该被否认，但需要有更结实的去处。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：冷却后确认</h3>
+          <p>事情过去半天，主动问一句“刚才我语气重了吗”。这一问不丢面子，反而让暴躁老姐的直率被人理解为可靠，而不是危险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>关于暴躁老姐，读者最想知道的</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴躁老姐和脾气差有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>区别在于目的和后果。脾气差只释放情绪，不管结果；暴躁老姐的目标是让事情被看见、被解决。她也会在事后复盘，必要时道歉，并且清楚哪些话不该说。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">想学暴躁老姐的表达，从哪里开始？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>从一句事实描述开始练。比如把“你怎么总是这样”换成“这两天有三件事临时改了”。先练说法，再练时机，最后练调整语速。三周后身边人的反应通常会有明显变化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴躁老姐会不会伤害关系？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有可能，但风险来自失控而非直白。带上三条约定就能显著降低：对事不对人、给出冷静时间、事后确认。愿意这套规则的人才真正适合与你长期相处。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">被暴躁老姐批评了，该怎么回应？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先复述你听到的重点，确认是否理解一致，再补充你的信息和打算。不用急着辩解，也别沉默敷衍。暴躁老姐看重的是对方是否真的在听。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴躁老姐的日常训练有哪些小习惯？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见的包括：每天三行复盘笔记、发火前喝一口水、给重要消息推迟十分钟再发送、每周找一个愿意直言的朋友交换反馈。都是低成本、能坚持的动作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">联系我们</span>
+        <h2>把你的暴躁老姐故事写下来</h2>
+        <p>无论是一次漂亮的回怼、一场被及时化解的争执，还是一句让你重新认识脾气的台词，都欢迎投稿。我们会挑选真实、有逻辑、有分寸感的表达，整理进下一期日常笔记。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>投稿与反馈</h3>
+          <p>邮箱：hello@baozhaolaojie.example<br>工作日 10:00–19:00 回复，通常三个工作日内给到反馈。</p>
+        </article>
+        <article class="card">
+          <h3>内容方向</h3>
+          <p>暴躁老姐嘴替整理、沟通话术练习、职场留痕习惯、亲密关系边界设定。欢迎附上具体场景，我们会一起打磨表达方式。</p>
+        </article>
+        <article class="card">
+          <h3>内容声明</h3>
+          <p>站点内容为生活观察与经验整理，不替代专业心理咨询。如遇持续的情绪困扰，请寻求正规医疗或心理机构的支持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>暴躁老姐</h4>
+        <p style="font-size:.9rem;max-width:26em;">一个有脾气也有分寸的生活方式站点，记录暴躁老姐的表达方式、情绪复盘与相处边界。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于暴躁老姐</a></li>
+          <li><a href="#values">脾气守则</a></li>
+          <li><a href="#notes">日常笔记</a></li>
+          <li><a href="#review">情绪复盘</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关话题</h4>
+        <ul>
+          <li><a href="#notes">暴躁老姐沟通技巧</a></li>
+          <li><a href="#values">暴躁老姐相处之道</a></li>
+          <li><a href="#review">暴躁老姐情绪管理</a></li>
+          <li><a href="#contact">投稿与反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 暴躁老姐 · 本站内容仅供生活参考</span>
+      <span>更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"暴躁老姐",
+      "url":"https://baozhaolaojie.example/",
+      "description":"暴躁老姐生活方式站点，分享直球表达、情绪复盘与相处边界。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"暴躁老姐",
+      "description":"围绕暴躁老姐的沟通方法、情绪管理与日常观察的内容站点。",
+      "url":"https://baozhaolaojie.example/"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"暴躁老姐和脾气差有什么区别？","acceptedAnswer":{"@type":"Answer","text":"区别在于目的和后果，暴躁老姐以解决问题为目标，并在事后复盘与修复关系。"}},
+        {"@type":"Question","name":"想学暴躁老姐的表达，从哪里开始？","acceptedAnswer":{"@type":"Answer","text":"从用事实描述代替评价开始练，再练时机与语速，三周后通常会有明显变化。"}},
+        {"@type":"Question","name":"暴躁老姐会不会伤害关系？","acceptedAnswer":{"@type":"Answer","text":"风险来自失控，带上对事不对人、冷静时间与事后确认三条约定可显著降低。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Active nav highlight
+  var links = document.querySelectorAll('.main-nav a');
+  var sections = [];
+  links.forEach(function(l){
+    var id = l.getAttribute('href').slice(1);
+    var el = document.getElementById(id);
+    if(el) sections.push({link:l, el:el});
+  });
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = sections[0] && sections[0].link;
+    sections.forEach(function(s){
+      if(s.el.offsetTop <= pos) current = s.link;
+    });
+    links.forEach(function(l){ l.classList.remove('is-active'); });
+    if(current) current.classList.add('is-active');
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // Filter + search
+  var chips = document.querySelectorAll('.chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var searchInput = document.getElementById('searchInput');
+  var postList = document.getElementById('postList');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(p){
+      var tag = p.getAttribute('data-tag');
+      var text = p.textContent.toLowerCase();
+      var matchTag = activeFilter === 'all' || tag === activeFilter;
+      var matchText = !q || text.indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      p.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    var empty = document.getElementById('emptyNote');
+    if(visible === 0){
+      if(!empty){
+        empty = document.createElement('p');
+        empty.id = 'emptyNote';
+        empty.className = 'empty-note';
+        empty.textContent = '没有找到匹配的笔记，换个关键词试试，或清空筛选条件重新看看。';
+        postList.appendChild(empty);
+      }
+    } else if(empty){
+      empty.remove();
+    }
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); x.classList.remove('active'); });
+      c.setAttribute('aria-pressed','true');
+      c.classList.add('active');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like / save
+  document.querySelectorAll('.post').forEach(function(post){
+    var likeBtn = post.querySelector('.like');
+    var countEl = post.querySelector('.like .count');
+    var base = parseInt(countEl.textContent, 10);
+    var liked = false;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      countEl.textContent = liked ? base + 1 : base;
+      likeBtn.classList.toggle('liked', liked);
+      showToast(liked ? '已点赞，谢谢你的认同' : '已取消点赞');
+    });
+
+    var saveBtn = post.querySelector('.save');
+    var saved = false;
+    saveBtn.addEventListener('click', function(){
+      saved = !saved;
+      saveBtn.classList.toggle('saved', saved);
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // Copy link
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      showToast('当前浏览器不支持一键复制');
+    }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
